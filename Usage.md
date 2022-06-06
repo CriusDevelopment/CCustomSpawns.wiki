@@ -7,6 +7,8 @@ Use `/ccustomspawns create <name>` to create a new spawn.
 <br>Spawn locations (not spawns) has their own actions.
 <br>Spawns (not spawn locations) can have their own permission.
 <br>You can edit everything in-game. But if you edit something from the file, you need to use `/ccustomspawns reload`
+<br>
+You don't have to add an IP to a spawn, its just a feature. If you don't add any IPs to a spawn it will be the default spawn.
 
 # Editing a spawn
 Use `/ccustomspawns edit <name>` to edit the specified spawn. Or just click the message.<br>
