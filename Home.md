@@ -1,1 +1,1 @@
-Wiki of CCustomSpawns
+Wiki moved to [here](https://docs.crius.dev/ccustomspawns/home)
